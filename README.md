@@ -1,4 +1,4 @@
-👩‍👩‍👧 Mahila Bachat Gat Management System
+👩‍👩‍👧 Mahila Bachat Gat (Women's Self Help Group)
 
 A Java-based **Women Self-Help Group (SHG) Management System** designed to digitize and simplify the management of Mahila Bachat Gats. The application helps administrators efficiently manage members, savings, loans, product orders, and financial records through a secure and user-friendly interface.
 
