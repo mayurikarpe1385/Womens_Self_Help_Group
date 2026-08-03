@@ -1,0 +1,110 @@
+<!DOCTYPE web-app PUBLIC
+ "-//Sun Microsystems, Inc.//DTD Web Application 2.3//EN"
+ "http://java.sun.com/dtd/web-app_2_3.dtd" >
+
+<web-app>
+  <display-name>Archetype Created Web Application</display-name>
+  <servlet>
+  	<servlet-name>RegisterServlet</servlet-name>
+  	<display-name>RegisterServlet</display-name>
+  	<description></description>
+  	<servlet-class>com.example.demo.RegisterServlet</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>loginsevlet</servlet-name>
+  	<display-name>loginsevlet</display-name>
+  	<description></description>
+  	<servlet-class>com.example.demo.loginsevlet</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>DashboardServlet</servlet-name>
+  	<display-name>DashboardServlet</display-name>
+  	<description></description>
+  	<servlet-class>com.example.demo.DashboardServlet</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>MemberServlet</servlet-name>
+  	<display-name>MemberServlet</display-name>
+  	<description></description>
+  	<servlet-class>com.example.demo.MemberServlet</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>CollectionServlet</servlet-name>
+  	<display-name>CollectionServlet</display-name>
+  	<description></description>
+  	<servlet-class>com.example.demo.CollectionServlet</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>LoanGivenServlet</servlet-name>
+  	<display-name>LoanGivenServlet</display-name>
+  	<description></description>
+  	<servlet-class>com.example.demo.LoanGivenServlet</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>LoanReceivedServlet</servlet-name>
+  	<display-name>LoanReceivedServlet</display-name>
+  	<description></description>
+  	<servlet-class>com.example.demo.LoanReceivedServlet</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>OrdersServlet</servlet-name>
+  	<display-name>OrdersServlet</display-name>
+  	<description></description>
+  	<servlet-class>com.example.demo.OrdersServlet</servlet-class>
+  </servlet>
+
+
+  <servlet>
+  	<servlet-name>messageutil</servlet-name>
+  	<display-name>messageutil</display-name>
+  	<description></description>
+  	<servlet-class>com.example.demo.messageutil</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>LogoutServlet</servlet-name>
+  	<display-name>LogoutServlet</display-name>
+  	<description></description>
+  	<servlet-class>com.example.demo.LogoutServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  	<servlet-name>RegisterServlet</servlet-name>
+  	<url-pattern>/RegisterServlet</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>loginsevlet</servlet-name>
+  	<url-pattern>/loginsevlet</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>DashboardServlet</servlet-name>
+  	<url-pattern>/DashboardServlet</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>MemberServlet</servlet-name>
+  	<url-pattern>/MemberServlet</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>CollectionServlet</servlet-name>
+  	<url-pattern>/CollectionServlet</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>LoanGivenServlet</servlet-name>
+  	<url-pattern>/LoanGivenServlet</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>LoanReceivedServlet</servlet-name>
+  	<url-pattern>/LoanReceivedServlet</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>OrdersServlet</servlet-name>
+  	<url-pattern>/OrdersServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+  	<servlet-name>messageutil</servlet-name>
+  	<url-pattern>/messageutil</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>LogoutServlet</servlet-name>
+  	<url-pattern>/LogoutServlet</url-pattern>
+  </servlet-mapping>
+</web-app>
