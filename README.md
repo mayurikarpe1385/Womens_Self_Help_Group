@@ -1,41 +1,38 @@
-👩‍👩‍👧 Mahila Bachat Gat (Women's Self Help Group)
+# **👩‍👩‍👧 Mahila Bachat Gat (Women's Self Help Group)**
 
 A Java-based **Women Self-Help Group (SHG) Management System** designed to digitize and simplify the management of Mahila Bachat Gats. The application helps administrators efficiently manage members, savings, loans, product orders, and financial records through a secure and user-friendly interface.
 
-🚀 Features
+## 🚀 Features
 
-- 👩 Member Registration & Management
-- 🔐 Secure Admin Login & Authentication
-- 💰 Savings Collection Management
-- 🏦 Loan Management (Issued & Repaid)
-- 📦 Product Order Management
-- 📊 Financial Dashboard & Reports
-- 📄 PDF Report Generation
-- 🌐 English & Marathi Language Support
-- 📱 Responsive Web Interface
-- 🔒 Password Encryption using BCrypt
+* 👩 Member Registration & Management
+* 🔐 Secure Admin Login & Authentication
+* 💰 Savings Collection Management
+* 🏦 Loan Management (Issued & Repaid)
+* 📦 Product Order Management
+* 📊 Financial Dashboard & Reports
+* 📄 PDF Report Generation
+* 🌐 English & Marathi Language Support
+* 📱 Responsive Web Interface
+* 🔒 Password Encryption using BCrypt
 
+## 🛠 Tech Stack
 
-🛠 Tech Stack
+* Java
+* JSP (JavaServer Pages)
+* Jakarta Servlets
+* HTML5
+* CSS3
+* JavaScript
+* MySQL
+* Apache Maven
+* Apache Tomcat
+* Eclipse IDE
+* iText PDF
+* jBCrypt
 
-- Java
-- JSP (JavaServer Pages)
-- Jakarta Servlets
-- HTML5
-- CSS3
-- JavaScript
-- MySQL
-- Apache Maven
-- Apache Tomcat
-- Eclipse IDE
-- iText PDF
-- jBCrypt
+## 📂 Project Structure
 
-
-
-📂 Project Structure
-
-```
+```text
 Mahila_Bachat_Gat_Management_System/
 │
 ├── src/
@@ -47,49 +44,49 @@ Mahila_Bachat_Gat_Management_System/
 ├── pom.xml
 ├── README.md
 └── database.sql
+```
 
+## ⚙️ Installation
 
-## ⚙ Installation
-
-### Clone the repository
+### Clone the Repository
 
 ```bash
 git clone https://github.com/your-username/Mahila-Bachat-Gat-Management-System.git
 ```
 
-**Go to project folder
+### Go to Project Folder
 
 ```bash
 cd Mahila-Bachat-Gat-Management-System
 ```
 
-**Import into Eclipse
+### Import into Eclipse
 
 Import the project as an **Existing Maven Project**.
 
-**Configure Database
+### Configure Database
 
-- Create a MySQL database.
-- Import the provided SQL file.
-- Update database credentials in the database connection class.
+* Create a MySQL database.
+* Import the provided SQL file.
+* Update database credentials in the database connection class.
 
-**Install Dependencies
+### Install Dependencies
 
 ```bash
 mvn clean install
 ```
 
-**Run the Application
+### Run the Application
 
 Deploy the project on **Apache Tomcat** and open:
 
-```
+```text
 http://localhost:8080/Mahila_Bachat_Gat/
 ```
 
 ---
 
-🎯 How It Works
+## 🎯 How It Works
 
 1. Login as Administrator.
 2. Register and manage SHG members.
@@ -101,22 +98,22 @@ http://localhost:8080/Mahila_Bachat_Gat/
 
 ---
 
-📌 Future Improvements
+## 📌 Future Improvements
 
-- 📱 Android Mobile Application
-- 💳 Online Payment Integration
-- 📩 SMS & Email Notifications
-- 📈 Advanced Analytics Dashboard
-- ☁ Cloud Deployment
-- 🔐 Role-Based Access Control
-- 📊 Monthly Financial Charts
-- 🔄 Automatic Data Backup
-- 📷 QR Code-Based Member Identification
-- 🌍 Additional Regional Language Support
+* 📱 Android Mobile Application
+* 💳 Online Payment Integration
+* 📩 SMS & Email Notifications
+* 📈 Advanced Analytics Dashboard
+* ☁️ Cloud Deployment
+* 🔐 Role-Based Access Control
+* 📊 Monthly Financial Charts
+* 🔄 Automatic Data Backup
+* 📷 QR Code-Based Member Identification
+* 🌍 Additional Regional Language Support
 
 ---
 
-⭐ Support
+## ⭐ Support
 
 If you like this project,
 
